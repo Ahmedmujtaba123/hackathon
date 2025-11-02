@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitchCraft – AI Startup Partner</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- 🔹 Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">💼 PitchCraft</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#generate">Generate</a></li>
+        <li><a href="#journey">Journey</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 🔹 Hero Section -->
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1 class="fade-in">PitchCraft – Tumhara AI Startup Partner 🚀</h1>
+      <p class="fade-in-delay">Apna idea likho aur startup pitch instantly generate karo.</p>
+      <button class="btn pulse" id="scrollBtn">Start Journey</button>
+    </div>
+  </section>
+
+  <!-- 🔹 Generate Pitch Section -->
+  <section id="generate" class="generate">
+    <h2 class="section-title glow">Generate Your Startup Pitch ✨</h2>
+    <p class="section-sub">Apna startup idea likho aur dekho magic happen hota hai 👇</p>
+
+    <div class="form-box">
+      <label for="ideaInput">Your Startup Idea:</label>
+      <textarea id="ideaInput" placeholder="e.g. An app that connects students with mentors"></textarea>
+      <button id="generateBtn" class="btn gradient-btn">Generate Pitch</button>
+    </div>
+
+    <div id="outputBox" class="output-box hidden slide-up">
+      <h3>✨ Generated Pitch</h3>
+      <p><strong>Startup Name:</strong> <span id="startupName"></span></p>
+      <p><strong>Tagline:</strong> <span id="startupTagline"></span></p>
+      <p><strong>Pitch:</strong> <span id="startupPitch"></span></p>
+    </div>
+  </section>
+
+  <!-- 🔹 Journey Section -->
+  <section id="journey" class="journey">
+    <h2 class="section-title glow">Your Journey to Build 🚀</h2>
+    <div class="steps">
+      <div class="step card">Understand the Problem</div>
+      <div class="step card">Design Your Idea</div>
+      <div class="step card">Generate Your Pitch</div>
+      <div class="step card">Share & Grow</div>
+    </div>
+  </section>
+
+  <!-- 🔹 Footer -->
+  <footer>
+    <p>© <span id="year"></span> PitchCraft • Made with 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
